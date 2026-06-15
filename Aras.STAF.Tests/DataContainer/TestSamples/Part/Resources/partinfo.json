@@ -1,0 +1,10 @@
+﻿{
+	"PartNumber": "PART0044",
+	"PartName": "TAF Part",
+	"DocumentNumber": "06098",
+	"PartBOM1": "PART0017",
+	"PARTBOM2": "PART0016",
+	"ECOTitle": "ECOTitle",
+	"DueDate": "11MAY26",
+	"ToState": "Manual Release"
+}

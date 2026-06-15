@@ -1,0 +1,10 @@
+﻿<AML>
+  <Item type="CAD" id="46400D9755F74211B47E9659F37F{uniqueIdCad}" action="add">
+    <has_change_pending>0</has_change_pending>
+    <is_standard>0</is_standard>
+    <is_template>0</is_template>
+    <owned_by_id>{userAliasId}</owned_by_id>
+    <permission_id keyed_name="Released CAD" type="Permission">BADFEE81D2844845BDDAEA8CB663281E</permission_id>
+    <item_number>Cad_01_{testPostfix}</item_number>
+  </Item>
+</AML>

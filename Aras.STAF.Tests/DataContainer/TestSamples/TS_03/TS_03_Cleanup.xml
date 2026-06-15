@@ -1,0 +1,3 @@
+﻿<AML>
+  <Item type="CAD" action="delete" where="[CAD].item_number in ('Cad_01_{testPostfix}')"/>
+</AML>

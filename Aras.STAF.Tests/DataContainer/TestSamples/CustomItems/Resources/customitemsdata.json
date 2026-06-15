@@ -1,0 +1,13 @@
+﻿{
+
+	"TestData": {
+		"ChildPartNumber": "PART0017",
+		"ParentPartNumber": "PART35",
+		"PartNumberToUpgradeSequence": "PART0016",
+		"CADNumber": "CADDOC002",
+		"filepath": "C:\\Users\\manasak.SG\\Downloads\\Test.docx"
+
+	}
+
+
+}

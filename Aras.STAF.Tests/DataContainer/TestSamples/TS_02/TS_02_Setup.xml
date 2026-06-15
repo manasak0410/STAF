@@ -1,0 +1,46 @@
+﻿<AML>
+  <Item type="Part" action="add">
+    <item_number>Part_01_{testPostfix}</item_number>
+    <name>Part_01_Name_{testPostfix}</name>
+    <owned_by_id>{userAliasId}</owned_by_id>
+    <Relationships>
+      <Item type="Part BOM" id="BF9B21D0DAD347A4A42428251DF5{uniqueIdPart}" action="add">
+        <quantity>2</quantity>
+        <related_id>
+          <Item type="Part" action="add">
+            <item_number>Part_02_{testPostfix}</item_number>
+            <name>Part_02_Name_{testPostfix}</name>
+          </Item>
+        </related_id>
+      </Item>
+      <Item type="Part BOM" action="add">
+        <related_id>
+          <Item type="Part" action="add">
+            <item_number>Part_03_{testPostfix}</item_number>
+            <name>Part_03_Name_{testPostfix}</name>
+            <Relationships>
+              <Item type="Part BOM" id="0D30B58AAE0346E8967EEFD5CB07{uniqueIdPart}" action="add">
+                <related_id>
+                  <Item type="Part" action="add">
+                    <item_number>Part_04_{testPostfix}</item_number>
+                    <name>Part_04_Name_{testPostfix}</name>
+                    <Relationships>
+                      <Item type="Part BOM" id="1D30158AAE5346E8967EEFD5CB07{uniqueIdPart}" action="add">
+                        <related_id>
+                          <Item type="Part" action="add">
+                            <item_number>Part_05_{testPostfix}</item_number>
+                            <name>Part_05_Name_{testPostfix}</name>
+                          </Item>
+                        </related_id>
+                      </Item>
+                    </Relationships>
+                  </Item>
+                </related_id>
+              </Item>
+            </Relationships>
+          </Item>
+        </related_id>
+      </Item>
+    </Relationships>
+  </Item>
+</AML>

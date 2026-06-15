@@ -1,0 +1,3 @@
+﻿<AML>
+  <Item type="Part" action="delete" where="[Part].item_number in ('Part_01_{testPostfix}','Part_02_{testPostfix}','Part_03_{testPostfix}','Part_04_{testPostfix}','Part_05_{testPostfix}','Part_06_{testPostfix}')"/>
+</AML>

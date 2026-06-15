@@ -1,0 +1,67 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net472</TargetFramework>
+		<Deterministic>true</Deterministic>
+		<AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+		<GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+		<RootNamespace>Aras.STAF.Tests</RootNamespace>
+		<OutDir>..\..\output\Aras.STAF.Tests\</OutDir>
+	</PropertyGroup>
+	<ItemGroup>
+	  <Compile Remove="DataContainer\TestSamples\Part\NewFolder\**" />
+	  <EmbeddedResource Remove="DataContainer\TestSamples\Part\NewFolder\**" />
+	  <None Remove="DataContainer\TestSamples\Part\NewFolder\**" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Remove="DataContainer\TestSamples\Part\Resources\partinfo.json" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Content Include="DataContainer\TestSamples\Aircraft\Resources\aircraftdata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\CustomItems\Resources\customitemsdata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\NoteLibrary\Resources\notelibrarydata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\DFPProject\Resources\dfpprojectdata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\ECO\Resources\ecodata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\Document\Resources\documentdata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\amr\Resources\amrdata.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Include="DataContainer\TestSamples\Part\Resources\partinfo.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Aras.TAF.Analyzer" Version="1.55.4803" />
+		<PackageReference Include="NUnit3TestAdapter" Version="3.14.0" />
+		<PackageReference Include="Selenium.WebDriver.ChromeDriver" Version="141.0.7390.12200" />
+		<PackageReference Include="Selenium.WebDriver.GeckoDriver" Version="0.30.0" />
+		<PackageReference Include="Selenium.WebDriver.MSEdgeDriver" Version="141.0.3537.71" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="TestCredentials.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+	<ItemGroup>
+		<None Update="DataContainer\**\*.*">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Aras.STAF.Customization\Aras.STAF.Customization.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Aras\TAF\ArasInnovator12\Actions\Chains\" />
+	</ItemGroup>
+</Project>
